@@ -15,5 +15,5 @@ Dépôt de travail pour le nouvel appel à projets parentalité 2027 (Fonds nati
 ## Pièces connexes (à verser)
 
 - **Formulaire FNP 27 - Graine de complicité.docx** – formulaire de demande rempli (gestionnaire : Ligue de l'enseignement Normandie ; action 1 : Journée autour du sport, mai 2027)
-- BP 2027 (budget prévisionnel Excel)
+- **BP 2027 - Graine de complicité.xlsx** – budget prévisionnel (montants indicatifs à valider)
 - Cahier des charges du volet parentalité
